@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://res.cloudinary.com/dgzgzx9ov/image/upload/v1753874462/2025-07-29_15-07-57_online-video-cutter.com_1_jmqsls.gif" alt="Header GIF" />
+ <img src="./assets/header.svg" width="100%" alt="Fernando de la Torre. Web apps with React and Next.js, cross-platform apps with Expo, backends in PHP and CodeIgniter, interfaces drawn in Figma." />
 </div>
 
 
